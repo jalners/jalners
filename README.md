@@ -25,6 +25,10 @@ Senior Software Engineer at [WebSpellChecker](https://github.com/WebSpellChecker
 - [Method for criticality analysis of vulnerabilities in Large Language Models](https://vottp.khmnu.edu.ua/index.php/vottp/article/view/786/769), 2026
 - [Trustworthiness Assessment: A Test Bench for AI-Enabled Critical Systems at the Edge](https://link.springer.com/chapter/10.1007/978-3-032-22372-2_33), 2026
 
+## Writing
+
+- [Befriending WYSIWYG Editors: Text Highlighting with Virtual Underlines](https://medium.com/beyond-webspellchecker/befriending-wysiwyg-editors-text-highlighting-with-virtual-underlines-48c80a680b2f), 2019
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/neretin/)
